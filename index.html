@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>User stories</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="body-style">
+    <section>
+        <div class="actions">
+            <div class="lien-messages">
+                <a href="#messages" class="mess">voir messages</a>
+                <a href="#nouveauMessage" class="mess">nouveau Message</a>
+                <a href="#effacer" class="mess">effacer un message</a>
+                <a href="#modifier" class="mess">modifier un message</a>
+
+            </div>
+            <div id="messages" class="lesmessages">
+                
+            </div>
+            <div id="nouveauMessage" class="nouveauMess"><form >
+                    <input type="text" class="contenuMess inputs" placeholder="ajoutez votre message">
+                    <input type="number" class="userID inputs" placeholder="ajoutez votre id">
+                    <input type="text" class="name inputs" placeholder="ajoutez votre nom">
+                    <input type="text" class="username inputs" placeholder="ajoutez votre nom d'utilisateur">
+                    <button type="submit" class="btnEnvoie">Envoyer</button>
+                </form>
+            </div>
+            <div id="effacer" class="deleteMess"></div>
+            <div id="modifier" class="modifMess"></div>
+
+        </div>
+        
+    </section>
+</body>
+<script src="index.js"></script>
+</html>
