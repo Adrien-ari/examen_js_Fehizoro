@@ -73,15 +73,3 @@ async function NouveauMessages() {
     console.error("Erreur :", error);
   }
 }
-// {
-//   "id": 7,
-//   "content": "À bientôt!",
-//   "userId": 2,
-//   "createdAt": "2025-08-11T20:48:56.000Z",
-//   "updatedAt": "2025-08-11T20:48:56.000Z",
-//   "user": {
-//     "id": 2,
-//     "name": "Bob Dupont",
-//     "username": "bob_d"
-//   }
-// },
